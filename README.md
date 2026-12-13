@@ -17,7 +17,7 @@ Hai my name is Muhammad Arsa Prayata
 <br>
 <br>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=arsa-sans&theme=dark" alt="arsa-sans" /></p>
+<p align="center"><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=arsa-sans&theme=dark" alt="arsa-sans" /></p>
 
 <br>
 <br>
